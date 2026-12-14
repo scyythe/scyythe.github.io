@@ -21,7 +21,7 @@
 title: Jade Hinz Personal Portfolio
 email: jhinz@oberlin.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  Portfolio of my work and skills as a data scientist.
+  This is a portfolio of my work and skills as a data scientist.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://scyythe.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  scyythe
