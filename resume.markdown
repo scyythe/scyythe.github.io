@@ -4,4 +4,4 @@ title: Resume
 permalink: /resume/
 ---
 
-<a href="resume.pdf">Download Resume</a>
+<a href="/downloads/resume.pdf">Download Resume</a>
